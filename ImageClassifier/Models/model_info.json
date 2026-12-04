@@ -1,0 +1,66 @@
+{
+  "TrainedAt": "2026-12-04T16:39:04.7999853+03:00",
+  "DatasetFolder": "C:\\Users\\MSİ\\source\\repos\\YMH219-ImageClassifier\\ImageClassifier\\bin\\Debug\\net10.0-windows\\Dataset",
+  "FeatureModel": "MobileNetV2 (ONNX, ImageNet ile ön eğitimli)",
+  "Trainer": "LbfgsMaximumEntropy (çok sınıflı lojistik regresyon)",
+  "ClassNames": [
+    "Ayçiçeği",
+    "Gül",
+    "Karahindiba",
+    "Lale",
+    "Papatya"
+  ],
+  "ImagesPerClass": {
+    "Ayçiçeği": 35,
+    "Gül": 35,
+    "Karahindiba": 35,
+    "Lale": 35,
+    "Papatya": 35
+  },
+  "ImageCount": 175,
+  "SkippedImages": 0,
+  "TrainCount": 133,
+  "TestCount": 42,
+  "Accuracy": 0.7857142857142857,
+  "MacroAccuracy": 0.7591919191919192,
+  "LogLoss": 0.5344104942917186,
+  "ConfusionMatrix": [
+    [
+      7,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      7,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  ],
+  "TrainingSeconds": 6.3491879,
+  "Environment": "CPU (16 çekirdek), 5 kategori"
+}
