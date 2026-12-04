@@ -23,7 +23,7 @@ Nesne Tabanlı Programlama (YMH 219) dersi için C#, Windows Forms ve **ML.NET**
 - **Kategori sayısı:** 5 (Ayçiçeği, Gül, Karahindiba, Lale, Papatya)
 - **Görüntü sayısı:** Eğitim için kategori başına 35 görüntü (`Dataset/`), modelin hiç görmediği kategori başına 5 test görüntüsü (`TestImages/`)
 - **Eğitim ortamı:** CPU (Intel Core i7-13620H, 16 iş parçacığı), GPU kullanılmadı. Eğitim yaklaşık 5-10 saniye sürer.
-- **Sonuç:** Test bölümünde yaklaşık %80-85 doğruluk. Ayrıntılar ekran görüntülerindeki "Eğitim Raporu"ndadır.
+- **Sonuç:** Test bölümünde %78,6 doğruluk (42 test görüntüsü). Ayrıntılar ekran görüntülerindeki "Eğitim Raporu"ndadır.
 
 ## Kurulum ve Çalıştırma
 1. Depoyu klonlayın: `git clone https://github.com/nisaeltekin/YMH219-ImageClassifier.git`
